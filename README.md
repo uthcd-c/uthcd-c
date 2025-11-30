@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 - 🌱 I’m currently learning from uTHCD dataset
 - 👯 I’m looking to collaborate on multiple neural networks
 - 🤔 I’m looking for help with making networks efficient and robust
-- 💬 Ask me about the mean Cooruption Error (mCE) latency of neural networks
+- 💬 Ask me about the mean Cooruption Error (mCE)@top-k, the latency and anything related to neural networks
 - 📫 How to reach me: Waiting for peer reviewers' permission
 - 😄 Pronouns: that
 - ⚡ Fun fact: I am a neural network managed by my authors
